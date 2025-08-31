@@ -1,0 +1,46 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background: #f9f9fb; color: #333; }
+
+/* Navbar */
+header { background: #0d47a1; padding: 15px 20px; color: white; position: sticky; top: 0; z-index: 1000; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 22px; font-weight: 700; }
+.logo span { color: #ffeb3b; }
+.nav-links { list-style: none; display: flex; gap: 15px; }
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+.nav-links .btn { background: white; color: #0d47a1; padding: 6px 12px; border-radius: 5px; font-size: 14px; font-weight: 600; }
+.nav-links .outline-btn { border: 2px solid white; background: transparent; color: white; }
+
+/* Hero */
+.hero { height: 80vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(120deg, #0d47a1, #1976d2); color: white; text-align: center; }
+.hero h2 span { color: #ffeb3b; }
+.hero .btn { margin: 10px; background: #ffeb3b; color: #0d47a1; }
+
+/* Sections */
+.section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+.section-title { font-size: 28px; color: #0d47a1; margin-bottom: 20px; text-align: center; }
+
+/* Skills */
+.skills-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.skill-badge { background: #e3f2fd; color: #0d47a1; padding: 10px 18px; border-radius: 20px; font-size: 14px; margin: 6px; font-weight: 600; transition: all 0.3s ease; }
+.skill-badge:hover { background: #0d47a1; color: white; }
+
+/* Projects */
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.project-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+.project-card:hover { transform: translateY(-5px); }
+.project-card h3 { color: #0d47a1; margin-bottom: 10px; }
+.project-card p { margin-bottom: 10px; }
+.project-card .btn { background: #0d47a1; color: white; padding: 6px 12px; border-radius: 5px; font-size: 14px; text-decoration: none; }
+
+/* Leadership */
+.leadership-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.leadership-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.leadership-card h3 { color: #0d47a1; margin-bottom: 10px; }
+
+/* Contact */
+.contact p { text-align: center; margin: 10px 0; }
+.contact a { color: #0d47a1; font-weight: 600; }
+
+/* Footer */
+footer { background: #0d47a1; color: white; text-align: center; padding: 15px; margin-top: 20px; }
